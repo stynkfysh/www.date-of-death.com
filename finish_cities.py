@@ -55,8 +55,8 @@ service_areas_html = f'''<!DOCTYPE html>
     <meta property="og:title" content="Service Areas — Date-of-Death Appraisals">
     <meta property="og:description" content="Serving {total}+ California cities and communities with certified desktop date-of-death appraisals.">
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://date-of-death.com/service-areas">
-    <link rel="canonical" href="https://date-of-death.com/service-areas">
+    <meta property="og:url" content="https://date-of-death.com/service-areas/">
+    <link rel="canonical" href="https://date-of-death.com/service-areas/">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -71,14 +71,14 @@ service_areas_html = f'''<!DOCTYPE html>
             <span></span><span></span><span></span>
         </button>
         <nav class="main-nav">
-            <a href="/why-desktop">Why Desktop</a>
-            <a href="/how-it-works">How It Works</a>
-            <a href="/pricing">Pricing</a>
-            <a href="/faq">FAQ</a>
-            <a href="/about">About</a>
-            <a href="/contact">Contact</a>
-            <a href="/service-areas" class="active">Service Areas</a>
-            <a href="/order" class="nav-cta">Order Now</a>
+            <a href="/why-desktop/">Why Desktop</a>
+            <a href="/how-it-works/">How It Works</a>
+            <a href="/pricing/">Pricing</a>
+            <a href="/faq/">FAQ</a>
+            <a href="/about/">About</a>
+            <a href="/contact/">Contact</a>
+            <a href="/service-areas/" class="active">Service Areas</a>
+            <a href="/order/" class="nav-cta">Order Now</a>
         </nav>
     </div>
 </header>
@@ -102,7 +102,7 @@ service_areas_html = f'''<!DOCTYPE html>
     <div class="container">
         <h2>Don\'t See Your Area?</h2>
         <p>We serve all of California. Even if your city isn\'t listed above, we can provide a certified desktop date-of-death appraisal for any residential property in the state.</p>
-        <a href="/order" class="hero-cta">Order Your Appraisal</a>
+        <a href="/order/" class="hero-cta">Order Your Appraisal</a>
     </div>
 </section>
 
@@ -110,21 +110,21 @@ service_areas_html = f'''<!DOCTYPE html>
     <div class="footer-inner">
         <div class="footer-col">
             <h4>Services</h4>
-            <a href="/pricing">Pricing</a>
-            <a href="/why-desktop">Why Desktop Appraisals</a>
-            <a href="/how-it-works">How It Works</a>
-            <a href="/order">Order Now</a>
+            <a href="/pricing/">Pricing</a>
+            <a href="/why-desktop/">Why Desktop Appraisals</a>
+            <a href="/how-it-works/">How It Works</a>
+            <a href="/order/">Order Now</a>
         </div>
         <div class="footer-col">
             <h4>Resources</h4>
-            <a href="/faq">FAQ</a>
-            <a href="/about">About &amp; Credentials</a>
-            <a href="/service-areas">Service Areas</a>
+            <a href="/faq/">FAQ</a>
+            <a href="/about/">About &amp; Credentials</a>
+            <a href="/service-areas/">Service Areas</a>
             <a href="/date-of-death-appraisal-referral-sheet.pdf">For CPAs &amp; Attorneys (PDF)</a>
         </div>
         <div class="footer-col">
             <h4>Contact</h4>
-            <a href="/contact">Contact Form</a>
+            <a href="/contact/">Contact Form</a>
         </div>
     </div>
     <div class="footer-bottom">
@@ -146,14 +146,14 @@ print(f'Rebuilt service-areas/index.html with {total} locations')
 today = NOW.strftime('%Y-%m-%d')
 urls = [
     ('https://date-of-death.com/', '1.0', 'monthly'),
-    ('https://date-of-death.com/why-desktop', '0.8', 'monthly'),
-    ('https://date-of-death.com/how-it-works', '0.8', 'monthly'),
-    ('https://date-of-death.com/pricing', '0.8', 'monthly'),
-    ('https://date-of-death.com/faq', '0.7', 'monthly'),
-    ('https://date-of-death.com/about', '0.7', 'monthly'),
-    ('https://date-of-death.com/contact', '0.6', 'monthly'),
-    ('https://date-of-death.com/order', '0.9', 'monthly'),
-    ('https://date-of-death.com/service-areas', '0.8', 'weekly'),
+    ('https://date-of-death.com/why-desktop/', '0.8', 'monthly'),
+    ('https://date-of-death.com/how-it-works/', '0.8', 'monthly'),
+    ('https://date-of-death.com/pricing/', '0.8', 'monthly'),
+    ('https://date-of-death.com/faq/', '0.7', 'monthly'),
+    ('https://date-of-death.com/about/', '0.7', 'monthly'),
+    ('https://date-of-death.com/contact/', '0.6', 'monthly'),
+    ('https://date-of-death.com/order/', '0.9', 'monthly'),
+    ('https://date-of-death.com/service-areas/', '0.8', 'weekly'),
 ]
 for loc in locs:
     slug = re.sub(r'[^a-z0-9]+', '-', loc['name'].lower().strip()).strip('-')

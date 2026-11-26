@@ -101,14 +101,14 @@ html = html.replace('class="hero hero-order"', 'class="hero hero-contact"')
 
 # Fix nav to standard
 std_nav = '''<nav class="main-nav">
-            <a href="/why-desktop">Why Desktop</a>
-            <a href="/how-it-works">How It Works</a>
-            <a href="/pricing">Pricing</a>
-            <a href="/faq">FAQ</a>
-            <a href="/about">About</a>
-            <a href="/contact" class="active">Contact</a>
-            <a href="/service-areas">Service Areas</a>
-            <a href="/order" class="nav-cta">Order Now</a>
+            <a href="/why-desktop/">Why Desktop</a>
+            <a href="/how-it-works/">How It Works</a>
+            <a href="/pricing/">Pricing</a>
+            <a href="/faq/">FAQ</a>
+            <a href="/about/">About</a>
+            <a href="/contact/" class="active">Contact</a>
+            <a href="/service-areas/">Service Areas</a>
+            <a href="/order/" class="nav-cta">Order Now</a>
         </nav>'''
 html = re.sub(r'<nav class="main-nav">.*?</nav>', std_nav, html, flags=re.DOTALL)
 
@@ -117,20 +117,20 @@ std_footer = '''<footer class="site-footer">
     <div class="footer-inner">
         <div class="footer-col">
             <h4>Services</h4>
-            <a href="/pricing">Pricing</a>
-            <a href="/why-desktop">Why Desktop Appraisals</a>
-            <a href="/how-it-works">How It Works</a>
-            <a href="/order">Order Now</a>
+            <a href="/pricing/">Pricing</a>
+            <a href="/why-desktop/">Why Desktop Appraisals</a>
+            <a href="/how-it-works/">How It Works</a>
+            <a href="/order/">Order Now</a>
         </div>
         <div class="footer-col">
             <h4>Resources</h4>
-            <a href="/faq">FAQ</a>
-            <a href="/about">About &amp; Credentials</a>
-            <a href="/service-areas">Service Areas</a>
+            <a href="/faq/">FAQ</a>
+            <a href="/about/">About &amp; Credentials</a>
+            <a href="/service-areas/">Service Areas</a>
         </div>
         <div class="footer-col">
             <h4>Contact</h4>
-            <a href="/contact">Contact Form</a>
+            <a href="/contact/">Contact Form</a>
         </div>
     </div>
     <div class="footer-bottom">

@@ -219,7 +219,7 @@ def generate_content(loc):
     faqs = [
         {
             "q": f"How much does a date-of-death appraisal cost {in_label}?",
-            "a": f"Our desktop date-of-death appraisals for properties {in_label} start at $299. Visit our <a href='/pricing'>pricing page</a> for current rates."
+            "a": f"Our desktop date-of-death appraisals for properties {in_label} start at $299. Visit our <a href='/pricing/'>pricing page</a> for current rates."
         },
         {
             "q": f"How long does a date-of-death appraisal take for a {name} property?",
@@ -286,7 +286,7 @@ def generate_page_html(loc):
         "@type": "LocalBusiness",
         "name": "Date-of-Death Appraisals",
         "description": f"Certified residential desktop appraisals for date-of-death valuations {il}, California.",
-        "url": f"https://date-of-death.com/{slug}",
+        "url": f"https://date-of-death.com/{slug}/",
         "telephone": "",
         "email": "orders@date-of-death.com",
         "address": {
@@ -313,7 +313,7 @@ def generate_page_html(loc):
         "provider": {
             "@type": "LocalBusiness",
             "name": "Date-of-Death Appraisals",
-            "url": "https://date-of-death.com"
+            "url": "https://date-of-death.com/"
         },
         "areaServed": [
             {
@@ -335,7 +335,7 @@ def generate_page_html(loc):
         "availableChannel": {
             "@type": "ServiceChannel",
             "serviceType": "Remote / Desktop",
-            "serviceUrl": "https://date-of-death.com/order",
+            "serviceUrl": "https://date-of-death.com/order/",
             "availableLanguage": ["English", "Spanish"]
         },
         "offers": {
@@ -349,7 +349,7 @@ def generate_page_html(loc):
                 "description": "Starting price for Basic Desktop Appraisal"
             }
         },
-        "termsOfService": "https://date-of-death.com/faq"
+        "termsOfService": "https://date-of-death.com/faq/"
     }, indent=2)
 
     faq_items = content["faqs"]
@@ -402,8 +402,8 @@ def generate_page_html(loc):
     <meta property="og:title" content="{title}">
     <meta property="og:description" content="{meta_desc}">
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://date-of-death.com/{slug}">
-    <link rel="canonical" href="https://date-of-death.com/{slug}">
+    <meta property="og:url" content="https://date-of-death.com/{slug}/">
+    <link rel="canonical" href="https://date-of-death.com/{slug}/">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -427,14 +427,14 @@ def generate_page_html(loc):
             <span></span><span></span><span></span>
         </button>
         <nav class="main-nav">
-            <a href="/why-desktop">Why Desktop</a>
-            <a href="/how-it-works">How It Works</a>
-            <a href="/pricing">Pricing</a>
-            <a href="/faq">FAQ</a>
-            <a href="/about">About</a>
-            <a href="/contact">Contact</a>
-            <a href="/service-areas">Service Areas</a>
-            <a href="/order" class="nav-cta">Order Now</a>
+            <a href="/why-desktop/">Why Desktop</a>
+            <a href="/how-it-works/">How It Works</a>
+            <a href="/pricing/">Pricing</a>
+            <a href="/faq/">FAQ</a>
+            <a href="/about/">About</a>
+            <a href="/contact/">Contact</a>
+            <a href="/service-areas/">Service Areas</a>
+            <a href="/order/" class="nav-cta">Order Now</a>
         </nav>
     </div>
 </header>
@@ -475,7 +475,7 @@ def generate_page_html(loc):
     <div class="container">
         <h2>Ready to Order?</h2>
         <p>Get a certified date-of-death appraisal for your {name} property. Transparent pricing, fast turnaround, no property visit required.</p>
-        <a href="/order" class="hero-cta">Order Your Appraisal</a>
+        <a href="/order/" class="hero-cta">Order Your Appraisal</a>
     </div>
 </section>
 
@@ -485,7 +485,7 @@ def generate_page_html(loc):
         <div class="trust-grid">
             <div class="trust-item">
                 <h3>1. Submit Your Order</h3>
-                <p>Provide the property address, date of death, and your contact information through our <a href="/order">online order form</a>.</p>
+                <p>Provide the property address, date of death, and your contact information through our <a href="/order/">online order form</a>.</p>
             </div>
             <div class="trust-item">
                 <h3>2. Research &amp; Analysis</h3>
@@ -496,7 +496,7 @@ def generate_page_html(loc):
                 <p>Receive your completed appraisal report, typically within 3–5 business days. The report meets USPAP standards and is accepted for IRS and legal purposes.</p>
             </div>
         </div>
-        <p>Learn more about <a href="/how-it-works">how our process works</a> or review our <a href="/pricing">transparent pricing</a>.</p>
+        <p>Learn more about <a href="/how-it-works/">how our process works</a> or review our <a href="/pricing/">transparent pricing</a>.</p>
     </div>
 </section>
 
@@ -510,7 +510,7 @@ def generate_page_html(loc):
     <div class="container">
         <h2>Serving All of {county} County</h2>
         <p>In addition to {name}, we provide date-of-death appraisals throughout {county} County and across California. Whether the property is a single-family home, condominium, or multi-unit residence, our certified appraiser can help.</p>
-        <a href="/order" class="hero-cta">Get Started Today</a>
+        <a href="/order/" class="hero-cta">Get Started Today</a>
     </div>
 </section>
 
@@ -518,21 +518,21 @@ def generate_page_html(loc):
     <div class="footer-inner">
         <div class="footer-col">
             <h4>Services</h4>
-            <a href="/pricing">Pricing</a>
-            <a href="/why-desktop">Why Desktop Appraisals</a>
-            <a href="/how-it-works">How It Works</a>
-            <a href="/order">Order Now</a>
+            <a href="/pricing/">Pricing</a>
+            <a href="/why-desktop/">Why Desktop Appraisals</a>
+            <a href="/how-it-works/">How It Works</a>
+            <a href="/order/">Order Now</a>
         </div>
         <div class="footer-col">
             <h4>Resources</h4>
-            <a href="/faq">FAQ</a>
-            <a href="/about">About &amp; Credentials</a>
-            <a href="/service-areas">Service Areas</a>
+            <a href="/faq/">FAQ</a>
+            <a href="/about/">About &amp; Credentials</a>
+            <a href="/service-areas/">Service Areas</a>
             <a href="/date-of-death-appraisal-referral-sheet.pdf">For CPAs &amp; Attorneys (PDF)</a>
         </div>
         <div class="footer-col">
             <h4>Contact</h4>
-            <a href="/contact">Contact Form</a>
+            <a href="/contact/">Contact Form</a>
         </div>
     </div>
     <div class="footer-bottom">

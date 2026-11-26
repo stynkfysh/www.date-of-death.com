@@ -108,7 +108,7 @@ def build_county_page(county, members):
         "@type": "Service",
         "name": f"Desktop Date-of-Death Appraisal — {county} County",
         "provider": {"@type": "LocalBusiness", "name": "Date-of-Death Appraisals",
-                     "url": "https://date-of-death.com"},
+                     "url": "https://date-of-death.com/"},
         "serviceType": "Desktop Real Estate Appraisal",
         "areaServed": {"@type": "AdministrativeArea", "name": f"{county} County, California"},
         "description": meta,
@@ -212,21 +212,21 @@ def build_county_page(county, members):
     <div class="footer-inner">
         <div class="footer-col">
             <h4>Services</h4>
-            <a href="/pricing">Pricing</a>
-            <a href="/why-desktop">Why Desktop Appraisals</a>
-            <a href="/how-it-works">How It Works</a>
-            <a href="/order">Order Now</a>
+            <a href="/pricing/">Pricing</a>
+            <a href="/why-desktop/">Why Desktop Appraisals</a>
+            <a href="/how-it-works/">How It Works</a>
+            <a href="/order/">Order Now</a>
         </div>
         <div class="footer-col">
             <h4>Resources</h4>
-            <a href="/faq">FAQ</a>
-            <a href="/about">About &amp; Credentials</a>
-            <a href="/service-areas">Service Areas</a>
+            <a href="/faq/">FAQ</a>
+            <a href="/about/">About &amp; Credentials</a>
+            <a href="/service-areas/">Service Areas</a>
             <a href="/date-of-death-appraisal-referral-sheet.pdf">For CPAs &amp; Attorneys (PDF)</a>
         </div>
         <div class="footer-col">
             <h4>Contact</h4>
-            <a href="/contact">Contact Form</a>
+            <a href="/contact/">Contact Form</a>
         </div>
     </div>
     <div class="footer-bottom">
@@ -289,18 +289,18 @@ print(f"Rebuilt service-areas with {total} locations + {len(county_slugs)} count
 today = NOW.strftime('%Y-%m-%d')
 urls = [
     ('https://date-of-death.com/', '1.0', 'monthly'),
-    ('https://date-of-death.com/why-desktop', '0.8', 'monthly'),
-    ('https://date-of-death.com/how-it-works', '0.8', 'monthly'),
-    ('https://date-of-death.com/pricing', '0.8', 'monthly'),
-    ('https://date-of-death.com/faq', '0.7', 'monthly'),
-    ('https://date-of-death.com/about', '0.7', 'monthly'),
-    ('https://date-of-death.com/contact', '0.6', 'monthly'),
-    ('https://date-of-death.com/order', '0.9', 'monthly'),
-    ('https://date-of-death.com/service-areas', '0.8', 'weekly'),
-    ('https://date-of-death.com/step-up-in-basis', '0.8', 'monthly'),
-    ('https://date-of-death.com/blog', '0.7', 'weekly'),
-    ('https://date-of-death.com/reviews', '0.7', 'monthly'),
-    ('https://date-of-death.com/submit-photos', '0.5', 'monthly'),
+    ('https://date-of-death.com/why-desktop/', '0.8', 'monthly'),
+    ('https://date-of-death.com/how-it-works/', '0.8', 'monthly'),
+    ('https://date-of-death.com/pricing/', '0.8', 'monthly'),
+    ('https://date-of-death.com/faq/', '0.7', 'monthly'),
+    ('https://date-of-death.com/about/', '0.7', 'monthly'),
+    ('https://date-of-death.com/contact/', '0.6', 'monthly'),
+    ('https://date-of-death.com/order/', '0.9', 'monthly'),
+    ('https://date-of-death.com/service-areas/', '0.8', 'weekly'),
+    ('https://date-of-death.com/step-up-in-basis/', '0.8', 'monthly'),
+    ('https://date-of-death.com/blog/', '0.7', 'weekly'),
+    ('https://date-of-death.com/reviews/', '0.7', 'monthly'),
+    ('https://date-of-death.com/submit-photos/', '0.5', 'monthly'),
 ]
 for cslug in sorted(county_slugs.values()):
     urls.append((f'https://date-of-death.com/{cslug}/', '0.7', 'monthly'))

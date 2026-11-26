@@ -359,7 +359,7 @@ def generate_blog_entry_html(entry):
         "publisher": {{
             "@type": "Organization",
             "name": "Date-of-Death Appraisals",
-            "url": "https://date-of-death.com"
+            "url": "https://date-of-death.com/"
         }}
     }}
     </script>
