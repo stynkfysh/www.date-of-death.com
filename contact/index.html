@@ -159,6 +159,20 @@
 </footer>
 
 <script>
+// dod-prefill: /contact/?address=...&ref=... pre-fills the form (used in agent referral emails)
+(function(){
+  try {
+    var q = new URLSearchParams(location.search);
+    var a = (q.get("address") || "").trim().slice(0, 300);
+    var r = (q.get("ref") || "").trim().slice(0, 100);
+    var pa = document.getElementById("property-addresses");
+    var qu = document.getElementById("question");
+    if (a && pa && !pa.value) pa.value = a;
+    if (a && qu && !qu.value) qu.value = "I would like a date-of-death appraisal for the property above." + (r ? "\n\nReferred by: " + r : "");
+  } catch (e) {}
+})();
+</script>
+<script>
 var _pageLoadTs = Date.now();
 
 // Submit handler
